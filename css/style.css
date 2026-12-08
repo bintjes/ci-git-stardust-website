@@ -165,8 +165,10 @@ dialog.lightbox::backdrop { background: rgba(10, 5, 2, .93); }
 .lightbox .lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
 
 /* Fiche technique */
-.tech { padding-left: 1.2rem; margin: 0 0 2rem; font-size: 1.3rem; }
+.tech-intro { font-size: 1.3rem; margin: 0 0 .6rem; }
+.tech { padding-left: 1.2rem; margin: 0 0 1rem; font-size: 1.3rem; }
 .tech li { margin-bottom: .3rem; }
+.tech + p { margin: 0 0 2rem; }
 
 /* Contact */
 .contact { text-align: center; }
